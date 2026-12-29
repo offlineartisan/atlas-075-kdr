@@ -1,10 +1,16 @@
 # atlas-075-kdr
 
-D-language Dplug suite (incl. `synth2`, stutter, color-bass tools)
+**Pulse shutter** · Program stutters and gates on an effects grid.
+
+![Atlas 075 Pulse shutter CLAP editor with Stutter, Ring, Cut and Blend controls](docs/screenshot.png)
+
+[More in Glitch and rhythm](https://github.com/offlineartisan/gedk-atlas#glitch-and-rhythm) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [klknn/kdr](https://github.com/klknn/kdr) (BSL-1.0) as a real-time stereo CLAP plugin (Sampler / MIDI / Utility) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — D-language Dplug suite (incl. `synth2`, stutter, color-bass tools)
 
 ## Download (Linux & macOS CLAP)
 
