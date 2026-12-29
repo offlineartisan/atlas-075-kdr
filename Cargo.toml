@@ -1,6 +1,6 @@
 [package]
 name = "atlas-075-kdr"
-version = "0.3.0"
+version = "0.4.0"
 edition = "2024"
 license = "MIT"
 description = "D-language Dplug suite (incl. `synth2`, stutter, color-bass tools)"
